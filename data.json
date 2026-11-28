@@ -15676,6 +15676,35 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 17992080,
+      "detail": "El Hilali",
+      "playerId": 28103,
+      "date": "2026-11-28",
+      "sourceId": "transfer|1795901827|0|2061477|28103|17992080:buy",
+      "overpay": 14012080,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 17992080,
+      "detail": "El Hilali",
+      "playerId": 28103,
+      "date": "2026-11-28",
+      "sourceId": "transfer|1795901827|0|2061477|28103|17992080:sell"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "venta",
+      "amount": 4261600,
+      "detail": "Brugué",
+      "playerId": 15396,
+      "date": "2026-11-28",
+      "sourceId": "transfer|1795894728|0|1594869|15396|4261600:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -17544,11 +17573,11 @@
       "sourceId": "roundfinished|1795536174|14|13990170|4200000"
     }
   ],
-  "lastSync": "2026-11-28T15:13:41.150715+00:00",
+  "lastSync": "2026-11-28T23:27:13.277851+00:00",
   "teamValues": {
     "valero10": 70180000,
-    "Jajajajajaja": 64220000,
-    "Saltamonti": 101850000,
+    "Jajajajajaja": 60240000,
+    "Saltamonti": 97660000,
     "Keko Kane": 74210000,
     "Real Vicentón Balompié": 72200000,
     "Tietes FC": 51760000,
@@ -17560,7 +17589,7 @@
     "anihi and the anihaloors": 61470000,
     "FC Carcelona": 64140000,
     "Tikitaki de Aatun": 65320000,
-    "Yastariabros": 46350000,
+    "Yastariabros": 50330000,
     "Error del sistema": 23450000
   }
 }
