@@ -15656,6 +15656,26 @@
       "sourceId": "transfer|1795815452|1|1594880|37495|19216422:sell"
     },
     {
+      "manager": "Gruu",
+      "type": "venta",
+      "amount": 3865900,
+      "detail": "Fran García",
+      "playerId": 5220,
+      "date": "2026-11-28",
+      "sourceId": "transfer|1795875538|0|13990414|5220|3865900:sell"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "compra",
+      "amount": 290000,
+      "detail": "Szczęsny",
+      "playerId": 34613,
+      "date": "2026-11-28",
+      "sourceId": "market|1795845821|0|11770405|34613|290000:buy",
+      "overpay": 0,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -17524,23 +17544,23 @@
       "sourceId": "roundfinished|1795536174|14|13990170|4200000"
     }
   ],
-  "lastSync": "2026-11-28T03:09:18.033444+00:00",
+  "lastSync": "2026-11-28T15:13:41.150715+00:00",
   "teamValues": {
-    "valero10": 70020000,
-    "Jajajajajaja": 64120000,
-    "Saltamonti": 101260000,
-    "Keko Kane": 74150000,
-    "Real Vicentón Balompié": 72440000,
-    "Tietes FC": 51700000,
-    "FCodina": 68650000,
-    "Quim fc": 69960000,
-    "Gruu": 53400000,
-    "Diablos Cojos": 62920000,
-    "Reial Club Estanislau": 68750000,
-    "anihi and the anihaloors": 61610000,
-    "FC Carcelona": 63900000,
-    "Tikitaki de Aatun": 65250000,
-    "Yastariabros": 46570000,
-    "Error del sistema": 23560000
+    "valero10": 70180000,
+    "Jajajajajaja": 64220000,
+    "Saltamonti": 101850000,
+    "Keko Kane": 74210000,
+    "Real Vicentón Balompié": 72200000,
+    "Tietes FC": 51760000,
+    "FCodina": 68830000,
+    "Quim fc": 70160000,
+    "Gruu": 49850000,
+    "Diablos Cojos": 63190000,
+    "Reial Club Estanislau": 68870000,
+    "anihi and the anihaloors": 61470000,
+    "FC Carcelona": 64140000,
+    "Tikitaki de Aatun": 65320000,
+    "Yastariabros": 46350000,
+    "Error del sistema": 23450000
   }
 }
