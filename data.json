@@ -15807,6 +15807,104 @@
       "sourceId": "transfer|1795948231|2|1603117|24326|5242446:sell"
     },
     {
+      "manager": "Real Vicentón Balompié",
+      "type": "compra",
+      "amount": 5742000,
+      "detail": "Suazo",
+      "playerId": 38194,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795991162|0|1594880|38194|5742000:buy",
+      "overpay": 2552000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "venta",
+      "amount": 5742000,
+      "detail": "Suazo",
+      "playerId": 38194,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795991162|0|1594880|38194|5742000:sell"
+    },
+    {
+      "manager": "Error del sistema",
+      "type": "venta",
+      "amount": 790100,
+      "detail": "Guruzeta",
+      "playerId": 17056,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795981751|0|13990170|17056|790100:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 3952800,
+      "detail": "Belocian",
+      "playerId": 43259,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795978387|0|1598649|43259|3952800:buy",
+      "overpay": 2572800,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "venta",
+      "amount": 3952800,
+      "detail": "Belocian",
+      "playerId": 43259,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795978387|0|1598649|43259|3952800:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 1836000,
+      "detail": "Murillo",
+      "playerId": 41413,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795978387|1|1598649|41413|1836000:buy",
+      "overpay": 1316000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 1836000,
+      "detail": "Murillo",
+      "playerId": 41413,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795978387|1|1598649|41413|1836000:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 13737600,
+      "detail": "Ángel Pérez",
+      "playerId": 39885,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795978387|2|1598649|39885|13737600:buy",
+      "overpay": 10627600,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "venta",
+      "amount": 13737600,
+      "detail": "Ángel Pérez",
+      "playerId": 39885,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795978387|2|1598649|39885|13737600:sell"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "venta",
+      "amount": 1564400,
+      "detail": "Lo Celso",
+      "playerId": 11686,
+      "date": "2026-11-29",
+      "sourceId": "transfer|1795976407|0|13978983|11686|1564400:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -17675,23 +17773,23 @@
       "sourceId": "roundfinished|1795536174|14|13990170|4200000"
     }
   ],
-  "lastSync": "2026-11-29T17:28:48.118969+00:00",
+  "lastSync": "2026-11-29T23:47:45.103199+00:00",
   "teamValues": {
     "valero10": 73340000,
     "Jajajajajaja": 69010000,
-    "Saltamonti": 94530000,
-    "Keko Kane": 74340000,
-    "Real Vicentón Balompié": 71880000,
+    "Saltamonti": 91340000,
+    "Keko Kane": 72860000,
+    "Real Vicentón Balompié": 75070000,
     "Tietes FC": 53970000,
     "FCodina": 69010000,
-    "Quim fc": 70520000,
+    "Quim fc": 70000000,
     "Gruu": 50010000,
-    "Diablos Cojos": 63490000,
+    "Diablos Cojos": 62110000,
     "Reial Club Estanislau": 66230000,
     "anihi and the anihaloors": 61570000,
     "FC Carcelona": 64250000,
-    "Tikitaki de Aatun": 63460000,
-    "Yastariabros": 51580000,
-    "Error del sistema": 23460000
+    "Tikitaki de Aatun": 68470000,
+    "Yastariabros": 48470000,
+    "Error del sistema": 22690000
   }
 }
