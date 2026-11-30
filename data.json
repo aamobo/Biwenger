@@ -15905,6 +15905,48 @@
       "sourceId": "transfer|1795976407|0|13978983|11686|1564400:sell"
     },
     {
+      "manager": "Tietes FC",
+      "type": "venta",
+      "amount": 2463400,
+      "detail": "Larrubia",
+      "playerId": 41412,
+      "date": "2026-11-30",
+      "sourceId": "transfer|1796018970|0|12756155|41412|2463400:sell"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 770000,
+      "detail": "Hugo Duro",
+      "playerId": 6259,
+      "date": "2026-11-30",
+      "sourceId": "market|1796018874|0|14039644|6259|770000:buy",
+      "overpay": -20000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 1989000,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-11-30",
+      "sourceId": "market|1796018874|1|12756155|34802|1989000:buy",
+      "overpay": 399000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "compra",
+      "amount": 490020,
+      "detail": "Arrasate",
+      "playerId": 19508,
+      "date": "2026-11-30",
+      "sourceId": "market|1796018874|2|1594880|19508|490020:buy",
+      "overpay": 20,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -17773,23 +17815,23 @@
       "sourceId": "roundfinished|1795536174|14|13990170|4200000"
     }
   ],
-  "lastSync": "2026-11-29T23:47:45.103199+00:00",
+  "lastSync": "2026-11-30T06:57:07.221656+00:00",
   "teamValues": {
-    "valero10": 73340000,
-    "Jajajajajaja": 69010000,
-    "Saltamonti": 91340000,
-    "Keko Kane": 72860000,
-    "Real Vicentón Balompié": 75070000,
-    "Tietes FC": 53970000,
-    "FCodina": 69010000,
-    "Quim fc": 70000000,
-    "Gruu": 50010000,
-    "Diablos Cojos": 62110000,
-    "Reial Club Estanislau": 66230000,
-    "anihi and the anihaloors": 61570000,
-    "FC Carcelona": 64250000,
-    "Tikitaki de Aatun": 68470000,
-    "Yastariabros": 48470000,
-    "Error del sistema": 22690000
+    "valero10": 73570000,
+    "Jajajajajaja": 69270000,
+    "Saltamonti": 91550000,
+    "Keko Kane": 72980000,
+    "Real Vicentón Balompié": 75290000,
+    "Tietes FC": 53410000,
+    "FCodina": 68980000,
+    "Quim fc": 71140000,
+    "Gruu": 50080000,
+    "Diablos Cojos": 62240000,
+    "Reial Club Estanislau": 66410000,
+    "anihi and the anihaloors": 61650000,
+    "FC Carcelona": 64270000,
+    "Tikitaki de Aatun": 68880000,
+    "Yastariabros": 48370000,
+    "Error del sistema": 22700000
   }
 }
