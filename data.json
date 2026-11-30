@@ -15947,6 +15947,82 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 3304800,
+      "detail": "Murillo",
+      "playerId": 41413,
+      "date": "2026-11-30",
+      "sourceId": "transfer|1796065128|0|14039644|41413|3304800:buy",
+      "overpay": 2704800,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 3304800,
+      "detail": "Murillo",
+      "playerId": 41413,
+      "date": "2026-11-30",
+      "sourceId": "transfer|1796065128|0|14039644|41413|3304800:sell"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "compra",
+      "amount": 28343520,
+      "detail": "Roberto Fernández",
+      "playerId": 35678,
+      "date": "2026-11-30",
+      "sourceId": "transfer|1796062197|0|13978983|35678|28343520:buy",
+      "overpay": 21633520,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "venta",
+      "amount": 28343520,
+      "detail": "Roberto Fernández",
+      "playerId": 35678,
+      "date": "2026-11-30",
+      "sourceId": "transfer|1796062197|0|13978983|35678|28343520:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "clausula_subida",
+      "amount": 1000000,
+      "detail": "Julián Alvarez",
+      "playerId": 34557,
+      "date": "2026-11-30",
+      "sourceId": "clauseincrement|1796061814|0|13979073|34557|1000000"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 1073700,
+      "detail": "Ndukwe",
+      "playerId": 42757,
+      "date": "2026-11-30",
+      "sourceId": "transfer|1796061587|0|13979073|42757|1073700:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "clausula_subida",
+      "amount": 5999070,
+      "detail": "Nico Williams",
+      "playerId": 21008,
+      "date": "2026-11-30",
+      "sourceId": "clauseincrement|1796044099|0|1598649|21008|5999070"
+    },
+    {
+      "manager": "FCodina",
+      "type": "venta",
+      "amount": 2679400,
+      "detail": "Marc Casadó",
+      "playerId": 32629,
+      "date": "2026-11-30",
+      "sourceId": "transfer|1796032747|0|14077779|32629|2679400:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -17815,22 +17891,22 @@
       "sourceId": "roundfinished|1795536174|14|13990170|4200000"
     }
   ],
-  "lastSync": "2026-11-30T06:57:07.221656+00:00",
+  "lastSync": "2026-11-30T22:06:38.907300+00:00",
   "teamValues": {
     "valero10": 73570000,
     "Jajajajajaja": 69270000,
     "Saltamonti": 91550000,
-    "Keko Kane": 72980000,
+    "Keko Kane": 79690000,
     "Real Vicentón Balompié": 75290000,
     "Tietes FC": 53410000,
-    "FCodina": 68980000,
-    "Quim fc": 71140000,
+    "FCodina": 66330000,
+    "Quim fc": 71740000,
     "Gruu": 50080000,
     "Diablos Cojos": 62240000,
-    "Reial Club Estanislau": 66410000,
-    "anihi and the anihaloors": 61650000,
+    "Reial Club Estanislau": 59700000,
+    "anihi and the anihaloors": 60560000,
     "FC Carcelona": 64270000,
-    "Tikitaki de Aatun": 68880000,
+    "Tikitaki de Aatun": 68280000,
     "Yastariabros": 48370000,
     "Error del sistema": 22700000
   }
