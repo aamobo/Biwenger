@@ -16297,6 +16297,42 @@
       "sourceId": "transfer|1796139337|1|13990414|32338|12680647:sell"
     },
     {
+      "manager": "FCodina",
+      "type": "clausula_subida",
+      "amount": 923000,
+      "detail": "Camavinga",
+      "playerId": 1733,
+      "date": "2026-12-02",
+      "sourceId": "clauseincrement|1796241654|0|14077779|1733|923000"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 745900,
+      "detail": "Valentín Gómez",
+      "playerId": 38318,
+      "date": "2026-12-02",
+      "sourceId": "transfer|1796224113|0|13979073|38318|745900:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 823800,
+      "detail": "Pablo Martínez",
+      "playerId": 4245,
+      "date": "2026-12-02",
+      "sourceId": "transfer|1796224113|1|13979073|4245|823800:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 2345400,
+      "detail": "Espart",
+      "playerId": 40075,
+      "date": "2026-12-02",
+      "sourceId": "transfer|1796224113|2|13979073|40075|2345400:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -18325,7 +18361,7 @@
       "sourceId": "roundfinished|1796140958|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-02T13:01:19.114197+00:00",
+  "lastSync": "2026-12-02T21:33:01.352371+00:00",
   "teamValues": {
     "valero10": 73890000,
     "Jajajajajaja": 70550000,
@@ -18338,7 +18374,7 @@
     "Reial Club Estanislau": 66550000,
     "Diablos Cojos": 60040000,
     "Gruu": 60990000,
-    "anihi and the anihaloors": 61570000,
+    "anihi and the anihaloors": 57580000,
     "FC Carcelona": 57250000,
     "Tikitaki de Aatun": 70210000,
     "Yastariabros": 48410000,
