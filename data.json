@@ -16424,6 +16424,26 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 3580200,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-05",
+      "sourceId": "transfer|1796429493|0|1598649|34802|3580200:buy",
+      "overpay": 1800200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "venta",
+      "amount": 3580200,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-05",
+      "sourceId": "transfer|1796429493|0|1598649|34802|3580200:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -18612,7 +18632,7 @@
       "sourceId": "roundfinished|1796313785|15|2061477|150000"
     }
   ],
-  "lastSync": "2026-12-04T20:28:50.812516+00:00",
+  "lastSync": "2026-12-05T02:48:04.313170+00:00",
   "teamValues": {
     "valero10": 73780000,
     "Saltamonti": 83570000,
@@ -18620,14 +18640,14 @@
     "Real Vicentón Balompié": 75860000,
     "Keko Kane": 74880000,
     "FCodina": 66450000,
-    "Tietes FC": 53100000,
+    "Tietes FC": 51320000,
     "Reial Club Estanislau": 67200000,
     "Quim fc": 69790000,
     "Gruu": 61040000,
     "Diablos Cojos": 60230000,
     "anihi and the anihaloors": 58080000,
     "FC Carcelona": 56930000,
-    "Tikitaki de Aatun": 70910000,
+    "Tikitaki de Aatun": 72690000,
     "Yastariabros": 48710000,
     "Error del sistema": 22660000
   }
