@@ -16537,6 +16537,147 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 5215428,
+      "detail": "Gavi",
+      "playerId": 24732,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796586184|0|12756155|24732|5215428:buy",
+      "overpay": 3885428,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "venta",
+      "amount": 5215428,
+      "detail": "Gavi",
+      "playerId": 24732,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796586184|0|12756155|24732|5215428:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 928900,
+      "detail": "Christensen",
+      "playerId": 26678,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796585507|0|13979073|26678|928900:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 580900,
+      "detail": "Valentini",
+      "playerId": 41609,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796585507|1|13979073|41609|580900:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 295600,
+      "detail": "Riki Rodríguez",
+      "playerId": 41081,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796585507|2|13979073|41081|295600:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 359000,
+      "detail": "Marrero",
+      "playerId": 31228,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796585507|3|13979073|31228|359000:sell"
+    },
+    {
+      "manager": "FCodina",
+      "type": "compra",
+      "amount": 4518000,
+      "detail": "Copete",
+      "playerId": 26344,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796585257|0|14077779|26344|4518000:buy",
+      "overpay": 2508000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 4518000,
+      "detail": "Copete",
+      "playerId": 26344,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796585257|0|14077779|26344|4518000:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "clausula_subida",
+      "amount": 1744632,
+      "detail": "Huijsen",
+      "playerId": 37495,
+      "date": "2026-12-06",
+      "sourceId": "clauseincrement|1796583903|0|1594880|37495|1744632"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 394800,
+      "detail": "José Salinas",
+      "playerId": 37723,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796583872|0|1594880|37723|394800:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "clausula_subida",
+      "amount": 1000000,
+      "detail": "Diego Rico",
+      "playerId": 5678,
+      "date": "2026-12-06",
+      "sourceId": "clauseincrement|1796583253|0|1594880|5678|1000000"
+    },
+    {
+      "manager": "FCodina",
+      "type": "venta",
+      "amount": 3288600,
+      "detail": "Requena",
+      "playerId": 37488,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796570338|0|14077779|37488|3288600:sell"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 9972000,
+      "detail": "Germán Valera",
+      "playerId": 20969,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796570180|0|2061477|20969|9972000:buy",
+      "overpay": 4432000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 9972000,
+      "detail": "Germán Valera",
+      "playerId": 20969,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796570180|0|2061477|20969|9972000:sell"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "venta",
+      "amount": 698200,
+      "detail": "Balde",
+      "playerId": 10040,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796563860|0|11770405|10040|698200:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -18725,23 +18866,23 @@
       "sourceId": "roundfinished|1796313785|15|2061477|150000"
     }
   ],
-  "lastSync": "2026-12-06T11:31:39.131210+00:00",
+  "lastSync": "2026-12-06T20:00:45.101576+00:00",
   "teamValues": {
     "valero10": 74390000,
     "Saltamonti": 84010000,
-    "Jajajajajaja": 76940000,
-    "Real Vicentón Balompié": 79340000,
+    "Jajajajajaja": 71400000,
+    "Real Vicentón Balompié": 78950000,
     "Keko Kane": 75430000,
-    "FCodina": 67620000,
-    "Tietes FC": 51030000,
-    "Reial Club Estanislau": 66720000,
-    "Quim fc": 71030000,
+    "FCodina": 66490000,
+    "Tietes FC": 52360000,
+    "Reial Club Estanislau": 65390000,
+    "Quim fc": 69020000,
     "Gruu": 61250000,
     "Diablos Cojos": 62190000,
-    "anihi and the anihaloors": 63560000,
-    "FC Carcelona": 56610000,
+    "anihi and the anihaloors": 61420000,
+    "FC Carcelona": 55880000,
     "Tikitaki de Aatun": 68860000,
-    "Yastariabros": 48760000,
+    "Yastariabros": 54300000,
     "Error del sistema": 22640000
   }
 }
