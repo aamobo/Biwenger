@@ -16678,6 +16678,55 @@
       "sourceId": "transfer|1796563860|0|11770405|10040|698200:sell"
     },
     {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 15487200,
+      "detail": "De Frutos",
+      "playerId": 18397,
+      "date": "2026-12-07",
+      "sourceId": "transfer|1796603299|0|2061477|18397|15487200:buy",
+      "overpay": 10607200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 15487200,
+      "detail": "De Frutos",
+      "playerId": 18397,
+      "date": "2026-12-07",
+      "sourceId": "transfer|1796603299|0|2061477|18397|15487200:sell"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "clausula_subida",
+      "amount": 4000000,
+      "detail": "Isco",
+      "playerId": 1249,
+      "date": "2026-12-06",
+      "sourceId": "clauseincrement|1796594582|0|13990176|1249|4000000"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 2527200,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796590798|0|1603117|34717|2527200:buy",
+      "overpay": 1687200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "FCodina",
+      "type": "venta",
+      "amount": 2527200,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-06",
+      "sourceId": "transfer|1796590798|0|1603117|34717|2527200:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -18866,23 +18915,23 @@
       "sourceId": "roundfinished|1796313785|15|2061477|150000"
     }
   ],
-  "lastSync": "2026-12-06T20:00:45.101576+00:00",
+  "lastSync": "2026-12-07T02:19:25.914788+00:00",
   "teamValues": {
     "valero10": 74390000,
     "Saltamonti": 84010000,
-    "Jajajajajaja": 71400000,
+    "Jajajajajaja": 72240000,
     "Real Vicentón Balompié": 78950000,
     "Keko Kane": 75430000,
-    "FCodina": 66490000,
+    "FCodina": 65650000,
     "Tietes FC": 52360000,
     "Reial Club Estanislau": 65390000,
     "Quim fc": 69020000,
     "Gruu": 61250000,
     "Diablos Cojos": 62190000,
-    "anihi and the anihaloors": 61420000,
+    "anihi and the anihaloors": 56540000,
     "FC Carcelona": 55880000,
     "Tikitaki de Aatun": 68860000,
-    "Yastariabros": 54300000,
+    "Yastariabros": 59180000,
     "Error del sistema": 22640000
   }
 }
