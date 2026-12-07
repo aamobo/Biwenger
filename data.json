@@ -16727,6 +16727,66 @@
       "sourceId": "transfer|1796590798|0|1603117|34717|2527200:sell"
     },
     {
+      "manager": "Diablos Cojos",
+      "type": "clausula_subida",
+      "amount": 2000000,
+      "detail": "Isco",
+      "playerId": 1249,
+      "date": "2026-12-07",
+      "sourceId": "clauseincrement|1796638846|0|13990176|1249|2000000"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 6444360,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-07",
+      "sourceId": "transfer|1796630834|0|13979073|34802|6444360:buy",
+      "overpay": 4254360,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 6444360,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-07",
+      "sourceId": "transfer|1796630834|0|13979073|34802|6444360:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 550010,
+      "detail": "Víctor García",
+      "playerId": 17121,
+      "date": "2026-12-07",
+      "sourceId": "market|1796623373|0|13979073|17121|550010:buy",
+      "overpay": 10010,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 7171200,
+      "detail": "Jonathan David",
+      "playerId": 43263,
+      "date": "2026-12-07",
+      "sourceId": "transfer|1796618579|0|1598649|43263|7171200:buy",
+      "overpay": 3411200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 7171200,
+      "detail": "Jonathan David",
+      "playerId": 43263,
+      "date": "2026-12-07",
+      "sourceId": "transfer|1796618579|0|1598649|43263|7171200:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -18915,23 +18975,23 @@
       "sourceId": "roundfinished|1796313785|15|2061477|150000"
     }
   ],
-  "lastSync": "2026-12-07T02:19:25.914788+00:00",
+  "lastSync": "2026-12-07T12:51:20.483646+00:00",
   "teamValues": {
-    "valero10": 74390000,
-    "Saltamonti": 84010000,
-    "Jajajajajaja": 72240000,
-    "Real Vicentón Balompié": 78950000,
-    "Keko Kane": 75430000,
-    "FCodina": 65650000,
-    "Tietes FC": 52360000,
-    "Reial Club Estanislau": 65390000,
-    "Quim fc": 69020000,
-    "Gruu": 61250000,
-    "Diablos Cojos": 62190000,
-    "anihi and the anihaloors": 56540000,
-    "FC Carcelona": 55880000,
-    "Tikitaki de Aatun": 68860000,
-    "Yastariabros": 59180000,
-    "Error del sistema": 22640000
+    "valero10": 74880000,
+    "Saltamonti": 84130000,
+    "Jajajajajaja": 68900000,
+    "Real Vicentón Balompié": 79250000,
+    "Keko Kane": 75580000,
+    "FCodina": 65850000,
+    "Tietes FC": 52820000,
+    "Reial Club Estanislau": 65330000,
+    "Quim fc": 69510000,
+    "Gruu": 61270000,
+    "Diablos Cojos": 62420000,
+    "anihi and the anihaloors": 59690000,
+    "FC Carcelona": 55620000,
+    "Tikitaki de Aatun": 70690000,
+    "Yastariabros": 59090000,
+    "Error del sistema": 22530000
   }
 }
