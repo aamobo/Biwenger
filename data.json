@@ -16925,6 +16925,75 @@
       "sourceId": "transfer|1796653967|1|14077779|5069|4590000:sell"
     },
     {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 985800,
+      "detail": "Hugo Duro",
+      "playerId": 6259,
+      "date": "2026-12-08",
+      "sourceId": "transfer|1796741510|0|14039644|6259|985800:sell"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 4548960,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-08",
+      "sourceId": "transfer|1796731640|0|12756155|34717|4548960:buy",
+      "overpay": 3468960,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 4548960,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-08",
+      "sourceId": "transfer|1796731640|0|12756155|34717|4548960:sell"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "venta",
+      "amount": 704100,
+      "detail": "Pedro Felipe",
+      "playerId": 33871,
+      "date": "2026-12-08",
+      "sourceId": "transfer|1796731375|0|12756155|33871|704100:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 570200,
+      "detail": "Raul García",
+      "playerId": 18382,
+      "date": "2026-12-08",
+      "sourceId": "transfer|1796713368|0|13979073|18382|570200:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 2650010,
+      "detail": "Javi Hernández",
+      "playerId": 25322,
+      "date": "2026-12-08",
+      "sourceId": "market|1796709918|0|13979073|25322|2650010:buy",
+      "overpay": 260010,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "valero10",
+      "type": "compra",
+      "amount": 1260000,
+      "detail": "Abde Rebbach",
+      "playerId": 30510,
+      "date": "2026-12-08",
+      "sourceId": "market|1796709918|1|1594907|30510|1260000:buy",
+      "overpay": 10000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -19111,25 +19180,185 @@
       "ts": 1796313785,
       "date": "2026-12-03",
       "sourceId": "roundfinished|1796313785|15|2061477|150000"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "prima",
+      "amount": 6000000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|0|14039644|6000000"
+    },
+    {
+      "manager": "valero10",
+      "type": "prima",
+      "amount": 5100000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|1|1594907|5100000"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "prima",
+      "amount": 5250000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|2|1594880|5250000"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "prima",
+      "amount": 5000000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|3|13990176|5000000"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "prima",
+      "amount": 4650000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|4|12756155|4650000"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "prima",
+      "amount": 4450000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|5|13979073|4450000"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "prima",
+      "amount": 4450000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|6|1598649|4450000"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "prima",
+      "amount": 4550000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|7|1597817|4550000"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "prima",
+      "amount": 4350000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|8|11770405|4350000"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "prima",
+      "amount": 4400000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|9|1603117|4400000"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "prima",
+      "amount": 4400000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|10|1594869|4400000"
+    },
+    {
+      "manager": "FCodina",
+      "type": "prima",
+      "amount": 4300000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|11|14077779|4300000"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "prima",
+      "amount": 4350000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|12|13978983|4350000"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "prima",
+      "amount": 4500000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|13|2061477|4500000"
+    },
+    {
+      "manager": "Gruu",
+      "type": "prima",
+      "amount": 4500000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|14|13990414|4500000"
+    },
+    {
+      "manager": "Error del sistema",
+      "type": "prima",
+      "amount": 4250000,
+      "detail": "Round 15",
+      "playerId": null,
+      "ts": 1796745729,
+      "date": "2026-12-08",
+      "sourceId": "roundfinished|1796745729|15|13990170|4250000"
     }
   ],
-  "lastSync": "2026-12-08T04:03:27.860133+00:00",
+  "lastSync": "2026-12-08T17:51:18.198079+00:00",
   "teamValues": {
-    "valero10": 71940000,
-    "Saltamonti": 84130000,
-    "Jajajajajaja": 72280000,
-    "Real Vicentón Balompié": 76930000,
-    "Keko Kane": 75580000,
-    "FCodina": 69160000,
-    "Tietes FC": 45370000,
-    "Reial Club Estanislau": 70230000,
-    "Quim fc": 69980000,
-    "Gruu": 61270000,
-    "Diablos Cojos": 62420000,
-    "anihi and the anihaloors": 59690000,
-    "FC Carcelona": 55620000,
-    "Tikitaki de Aatun": 70690000,
-    "Yastariabros": 59090000,
-    "Error del sistema": 22530000
+    "valero10": 73580000,
+    "Saltamonti": 84050000,
+    "Real Vicentón Balompié": 77420000,
+    "Jajajajajaja": 71720000,
+    "Tietes FC": 46250000,
+    "Quim fc": 69610000,
+    "Keko Kane": 75450000,
+    "FCodina": 69530000,
+    "Reial Club Estanislau": 70240000,
+    "Diablos Cojos": 62760000,
+    "anihi and the anihaloors": 62120000,
+    "Gruu": 61230000,
+    "FC Carcelona": 55300000,
+    "Tikitaki de Aatun": 70720000,
+    "Yastariabros": 58980000,
+    "Error del sistema": 22460000
   }
 }
