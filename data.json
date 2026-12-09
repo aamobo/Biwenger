@@ -16994,6 +16994,55 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 3099000,
+      "detail": "Revivo",
+      "playerId": 43268,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796782674|0|1598649|43268|3099000:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 7655400,
+      "detail": "Camavinga",
+      "playerId": 1733,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796782640|0|1598649|1733|7655400:buy",
+      "overpay": 4815400,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "FCodina",
+      "type": "venta",
+      "amount": 7655400,
+      "detail": "Camavinga",
+      "playerId": 1733,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796782640|0|1598649|1733|7655400:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 5540400,
+      "detail": "Rubén Vargas",
+      "playerId": 35615,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796782640|1|1598649|35615|5540400:buy",
+      "overpay": 3610400,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 5540400,
+      "detail": "Rubén Vargas",
+      "playerId": 35615,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796782640|1|1598649|35615|5540400:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -19342,22 +19391,22 @@
       "sourceId": "roundfinished|1796745729|15|13990170|4250000"
     }
   ],
-  "lastSync": "2026-12-08T17:51:18.198079+00:00",
+  "lastSync": "2026-12-09T03:24:47.704087+00:00",
   "teamValues": {
     "valero10": 73580000,
     "Saltamonti": 84050000,
-    "Real Vicentón Balompié": 77420000,
+    "Real Vicentón Balompié": 75490000,
     "Jajajajajaja": 71720000,
     "Tietes FC": 46250000,
     "Quim fc": 69610000,
     "Keko Kane": 75450000,
-    "FCodina": 69530000,
+    "FCodina": 66690000,
     "Reial Club Estanislau": 70240000,
     "Diablos Cojos": 62760000,
     "anihi and the anihaloors": 62120000,
     "Gruu": 61230000,
     "FC Carcelona": 55300000,
-    "Tikitaki de Aatun": 70720000,
+    "Tikitaki de Aatun": 72510000,
     "Yastariabros": 58980000,
     "Error del sistema": 22460000
   }
