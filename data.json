@@ -17043,6 +17043,273 @@
       "sourceId": "transfer|1796782640|1|1598649|35615|5540400:sell"
     },
     {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 27876960,
+      "detail": "De Frutos",
+      "playerId": 18397,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836419|0|12756155|18397|27876960:buy",
+      "overpay": 22636960,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "venta",
+      "amount": 27876960,
+      "detail": "De Frutos",
+      "playerId": 18397,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836419|0|12756155|18397|27876960:sell"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "clausula_subida",
+      "amount": 4000000,
+      "detail": "Valverde",
+      "playerId": 9402,
+      "date": "2026-12-09",
+      "sourceId": "clauseincrement|1796836411|0|1594869|9402|4000000"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "compra",
+      "amount": 39463200,
+      "detail": "Budimir",
+      "playerId": 18398,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836388|0|1594869|18398|39463200:buy",
+      "overpay": 26463200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "venta",
+      "amount": 39463200,
+      "detail": "Budimir",
+      "playerId": 18398,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836388|0|1594869|18398|39463200:sell"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "compra",
+      "amount": 17949600,
+      "detail": "Germán Valera",
+      "playerId": 20969,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836388|1|1594869|20969|17949600:buy",
+      "overpay": 12379600,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "venta",
+      "amount": 17949600,
+      "detail": "Germán Valera",
+      "playerId": 20969,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836388|1|1594869|20969|17949600:sell"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "compra",
+      "amount": 12186000,
+      "detail": "Sergio Canales",
+      "playerId": 947,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836388|2|1594869|947|12186000:buy",
+      "overpay": 7976000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 12186000,
+      "detail": "Sergio Canales",
+      "playerId": 947,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796836388|2|1594869|947|12186000:sell"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 28284163,
+      "detail": "Fornals",
+      "playerId": 2597,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796835244|0|1603117|2597|28284163:buy",
+      "overpay": 22014163,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "venta",
+      "amount": 28284163,
+      "detail": "Fornals",
+      "playerId": 2597,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796835244|0|1603117|2597|28284163:sell"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "clausula_subida",
+      "amount": 4000000,
+      "detail": "Pape Gueye",
+      "playerId": 30081,
+      "date": "2026-12-09",
+      "sourceId": "clauseincrement|1796831311|0|14039644|30081|4000000"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 16120800,
+      "detail": "Antony",
+      "playerId": 35770,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796830669|0|14039644|35770|16120800:buy",
+      "overpay": 9580800,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "venta",
+      "amount": 16120800,
+      "detail": "Antony",
+      "playerId": 35770,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796830669|0|14039644|35770|16120800:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 1537900,
+      "detail": "Cepeda",
+      "playerId": 39874,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796825008|0|1594880|39874|1537900:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "compra",
+      "amount": 18604080,
+      "detail": "Suazo",
+      "playerId": 38194,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796824994|0|1594880|38194|18604080:buy",
+      "overpay": 15144080,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 18604080,
+      "detail": "Suazo",
+      "playerId": 38194,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796824994|0|1594880|38194|18604080:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 5666400,
+      "detail": "Tárrega",
+      "playerId": 26592,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796813861|0|13979073|26592|5666400:buy",
+      "overpay": 3226400,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "FCodina",
+      "type": "venta",
+      "amount": 5666400,
+      "detail": "Tárrega",
+      "playerId": 26592,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796813861|0|13979073|26592|5666400:sell"
+    },
+    {
+      "manager": "FCodina",
+      "type": "compra",
+      "amount": 12908160,
+      "detail": "Jonathan David",
+      "playerId": 43263,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796813861|1|14077779|43263|12908160:buy",
+      "overpay": 8988160,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 12908160,
+      "detail": "Jonathan David",
+      "playerId": 43263,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796813861|1|14077779|43263|12908160:sell"
+    },
+    {
+      "manager": "FCodina",
+      "type": "compra",
+      "amount": 3672000,
+      "detail": "Rosier",
+      "playerId": 33970,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796812808|0|14077779|33970|3672000:buy",
+      "overpay": 1632000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 3672000,
+      "detail": "Rosier",
+      "playerId": 33970,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796812808|0|14077779|33970|3672000:sell"
+    },
+    {
+      "manager": "FCodina",
+      "type": "compra",
+      "amount": 3924000,
+      "detail": "Isaac Romero",
+      "playerId": 32363,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796812808|1|14077779|32363|3924000:buy",
+      "overpay": 1744000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 3924000,
+      "detail": "Isaac Romero",
+      "playerId": 32363,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796812808|1|14077779|32363|3924000:sell"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "clausula_subida",
+      "amount": 3000000,
+      "detail": "Isco",
+      "playerId": 1249,
+      "date": "2026-12-09",
+      "sourceId": "clauseincrement|1796805901|0|13990176|1249|3000000"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 580000,
+      "detail": "Peque",
+      "playerId": 34127,
+      "date": "2026-12-09",
+      "sourceId": "market|1796796258|0|12756155|34127|580000:buy",
+      "overpay": 10000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -19391,23 +19658,23 @@
       "sourceId": "roundfinished|1796745729|15|13990170|4250000"
     }
   ],
-  "lastSync": "2026-12-09T03:24:47.704087+00:00",
+  "lastSync": "2026-12-09T17:15:27.331726+00:00",
   "teamValues": {
-    "valero10": 73580000,
-    "Saltamonti": 84050000,
-    "Real Vicentón Balompié": 75490000,
-    "Jajajajajaja": 71720000,
-    "Tietes FC": 46250000,
-    "Quim fc": 69610000,
-    "Keko Kane": 75450000,
-    "FCodina": 66690000,
-    "Reial Club Estanislau": 70240000,
-    "Diablos Cojos": 62760000,
-    "anihi and the anihaloors": 62120000,
-    "Gruu": 61230000,
-    "FC Carcelona": 55300000,
-    "Tikitaki de Aatun": 72510000,
-    "Yastariabros": 58980000,
-    "Error del sistema": 22460000
+    "valero10": 73780000,
+    "Saltamonti": 93910000,
+    "Real Vicentón Balompié": 77520000,
+    "Jajajajajaja": 74700000,
+    "Tietes FC": 52500000,
+    "Quim fc": 70200000,
+    "Keko Kane": 75070000,
+    "FCodina": 72390000,
+    "Reial Club Estanislau": 70140000,
+    "Diablos Cojos": 62890000,
+    "anihi and the anihaloors": 62980000,
+    "Gruu": 61120000,
+    "FC Carcelona": 42020000,
+    "Tikitaki de Aatun": 69100000,
+    "Yastariabros": 48050000,
+    "Error del sistema": 22400000
   }
 }
