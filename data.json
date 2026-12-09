@@ -17310,6 +17310,35 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "FC Carcelona",
+      "type": "compra",
+      "amount": 56052000,
+      "detail": "Pedri",
+      "playerId": 19441,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796844186|0|11770405|19441|56052000:buy",
+      "overpay": 39402000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "venta",
+      "amount": 56052000,
+      "detail": "Pedri",
+      "playerId": 19441,
+      "date": "2026-12-09",
+      "sourceId": "transfer|1796844186|0|11770405|19441|56052000:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "clausula_subida",
+      "amount": 1000000,
+      "detail": "Aubameyang",
+      "playerId": 25769,
+      "date": "2026-12-09",
+      "sourceId": "clauseincrement|1796836640|0|13979073|25769|1000000"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -19658,7 +19687,7 @@
       "sourceId": "roundfinished|1796745729|15|13990170|4250000"
     }
   ],
-  "lastSync": "2026-12-09T17:15:27.331726+00:00",
+  "lastSync": "2026-12-09T20:12:08.364802+00:00",
   "teamValues": {
     "valero10": 73780000,
     "Saltamonti": 93910000,
@@ -19666,13 +19695,13 @@
     "Jajajajajaja": 74700000,
     "Tietes FC": 52500000,
     "Quim fc": 70200000,
-    "Keko Kane": 75070000,
+    "Keko Kane": 58420000,
     "FCodina": 72390000,
     "Reial Club Estanislau": 70140000,
     "Diablos Cojos": 62890000,
     "anihi and the anihaloors": 62980000,
     "Gruu": 61120000,
-    "FC Carcelona": 42020000,
+    "FC Carcelona": 58670000,
     "Tikitaki de Aatun": 69100000,
     "Yastariabros": 48050000,
     "Error del sistema": 22400000
