@@ -17399,6 +17399,55 @@
       "sourceId": "transfer|1796847572|0|1598649|17057|10839999:sell"
     },
     {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 225200,
+      "detail": "Sannadi",
+      "playerId": 33938,
+      "date": "2026-12-10",
+      "sourceId": "transfer|1796942100|0|13979073|33938|225200:sell"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 12212136,
+      "detail": "Guedes",
+      "playerId": 10745,
+      "date": "2026-12-10",
+      "sourceId": "transfer|1796932602|0|14039644|10745|12212136:buy",
+      "overpay": 8392136,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "venta",
+      "amount": 12212136,
+      "detail": "Guedes",
+      "playerId": 10745,
+      "date": "2026-12-10",
+      "sourceId": "transfer|1796932602|0|14039644|10745|12212136:sell"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 14638320,
+      "detail": "Copete",
+      "playerId": 26344,
+      "date": "2026-12-10",
+      "sourceId": "transfer|1796930911|0|12756155|26344|14638320:buy",
+      "overpay": 11958320,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 14638320,
+      "detail": "Copete",
+      "playerId": 26344,
+      "date": "2026-12-10",
+      "sourceId": "transfer|1796930911|0|12756155|26344|14638320:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -18234,141 +18283,6 @@
       "playerId": null,
       "date": "2026-09-21",
       "sourceId": "roundfinished|1790002953|14|13990176|3550000"
-    },
-    {
-      "manager": "Reial Club Estanislau",
-      "type": "prima",
-      "amount": 3150000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|0|1597817|3150000"
-    },
-    {
-      "manager": "Diablos Cojos",
-      "type": "prima",
-      "amount": 3050000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|1|13990176|3050000"
-    },
-    {
-      "manager": "Tietes FC",
-      "type": "prima",
-      "amount": 2950000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|2|12756155|2950000"
-    },
-    {
-      "manager": "Keko Kane",
-      "type": "prima",
-      "amount": 2900000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|3|13978983|2900000"
-    },
-    {
-      "manager": "Gruu",
-      "type": "prima",
-      "amount": 2900000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|4|13990414|2900000"
-    },
-    {
-      "manager": "valero10",
-      "type": "prima",
-      "amount": 2600000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|5|1594907|2600000"
-    },
-    {
-      "manager": "FC Carcelona",
-      "type": "prima",
-      "amount": 2500000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|6|11770405|2500000"
-    },
-    {
-      "manager": "Quim fc",
-      "type": "prima",
-      "amount": 2450000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|7|14039644|2450000"
-    },
-    {
-      "manager": "anihi and the anihaloors",
-      "type": "prima",
-      "amount": 2400000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|8|13979073|2400000"
-    },
-    {
-      "manager": "Saltamonti",
-      "type": "prima",
-      "amount": 2300000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|9|1594869|2300000"
-    },
-    {
-      "manager": "Jajajajajaja",
-      "type": "prima",
-      "amount": 2150000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|10|1603117|2150000"
-    },
-    {
-      "manager": "Tikitaki de Aatun",
-      "type": "prima",
-      "amount": 2100000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|11|1598649|2100000"
-    },
-    {
-      "manager": "Real Vicentón Balompié",
-      "type": "prima",
-      "amount": 2000000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|12|1594880|2000000"
-    },
-    {
-      "manager": "FCodina",
-      "type": "prima",
-      "amount": 1950000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|13|14077779|1950000"
-    },
-    {
-      "manager": "Error del sistema",
-      "type": "prima",
-      "amount": 800000,
-      "detail": "Round 8",
-      "playerId": null,
-      "date": "2026-10-13",
-      "sourceId": "roundfinished|1791903838|14|13990170|800000"
     },
     {
       "manager": "Diablos Cojos",
@@ -19745,21 +19659,171 @@
       "ts": 1796745729,
       "date": "2026-12-08",
       "sourceId": "roundfinished|1796745729|15|13990170|4250000"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "prima",
+      "amount": 4850000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|0|12756155|4850000"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "prima",
+      "amount": 4800000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|1|13990176|4800000"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "prima",
+      "amount": 4400000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|2|1598649|4400000"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "prima",
+      "amount": 4100000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|3|1597817|4100000"
+    },
+    {
+      "manager": "Gruu",
+      "type": "prima",
+      "amount": 4400000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|4|13990414|4400000"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "prima",
+      "amount": 4400000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|5|13978983|4400000"
+    },
+    {
+      "manager": "valero10",
+      "type": "prima",
+      "amount": 4000000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|6|1594907|4000000"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "prima",
+      "amount": 4150000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|7|13979073|4150000"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "prima",
+      "amount": 4200000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|8|11770405|4200000"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "prima",
+      "amount": 4300000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|9|14039644|4300000"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "prima",
+      "amount": 4700000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|10|1603117|4700000"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "prima",
+      "amount": 4550000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|11|1594880|4550000"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "prima",
+      "amount": 4550000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|12|1594869|4550000"
+    },
+    {
+      "manager": "FCodina",
+      "type": "prima",
+      "amount": 4650000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|13|14077779|4650000"
+    },
+    {
+      "manager": "Error del sistema",
+      "type": "prima",
+      "amount": 4450000,
+      "detail": "Round 8 (postponed)",
+      "playerId": null,
+      "ts": 1796918676,
+      "date": "2026-12-10",
+      "sourceId": "roundfinished|1796918676|14|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-10T09:15:26.937289+00:00",
+  "lastSync": "2026-12-11T05:30:22.918362+00:00",
   "teamValues": {
     "valero10": 74180000,
-    "Saltamonti": 94110000,
     "Real Vicentón Balompié": 77940000,
+    "Saltamonti": 94110000,
     "Jajajajajaja": 75100000,
-    "Tietes FC": 53220000,
-    "Quim fc": 73460000,
-    "Keko Kane": 58470000,
+    "Tietes FC": 55900000,
+    "Quim fc": 74600000,
     "FCodina": 72750000,
+    "Keko Kane": 54650000,
     "Reial Club Estanislau": 70150000,
     "Diablos Cojos": 63240000,
-    "anihi and the anihaloors": 63680000,
+    "anihi and the anihaloors": 63450000,
     "Gruu": 61200000,
     "FC Carcelona": 58390000,
     "Tikitaki de Aatun": 72220000,
