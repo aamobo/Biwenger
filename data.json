@@ -17448,6 +17448,28 @@
       "sourceId": "transfer|1796930911|0|12756155|26344|14638320:sell"
     },
     {
+      "manager": "Keko Kane",
+      "type": "compra",
+      "amount": 1810000,
+      "detail": "Javi Rodríguez",
+      "playerId": 33839,
+      "date": "2026-12-11",
+      "sourceId": "market|1796969037|0|13978983|33839|1810000:buy",
+      "overpay": 30000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "compra",
+      "amount": 350000,
+      "detail": "Pablo Marín",
+      "playerId": 29034,
+      "date": "2026-12-11",
+      "sourceId": "market|1796969037|1|1594869|29034|350000:buy",
+      "overpay": 90000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -19811,23 +19833,23 @@
       "sourceId": "roundfinished|1796918676|14|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-11T05:30:22.918362+00:00",
+  "lastSync": "2026-12-11T23:00:14.681279+00:00",
   "teamValues": {
-    "valero10": 74180000,
-    "Real Vicentón Balompié": 77940000,
-    "Saltamonti": 94110000,
-    "Jajajajajaja": 75100000,
-    "Tietes FC": 55900000,
-    "Quim fc": 74600000,
-    "FCodina": 72750000,
-    "Keko Kane": 54650000,
-    "Reial Club Estanislau": 70150000,
-    "Diablos Cojos": 63240000,
-    "anihi and the anihaloors": 63450000,
-    "Gruu": 61200000,
-    "FC Carcelona": 58390000,
-    "Tikitaki de Aatun": 72220000,
-    "Yastariabros": 47940000,
+    "valero10": 74340000,
+    "Real Vicentón Balompié": 78160000,
+    "Saltamonti": 94360000,
+    "Jajajajajaja": 75230000,
+    "Tietes FC": 56590000,
+    "Quim fc": 74750000,
+    "FCodina": 72950000,
+    "Keko Kane": 56400000,
+    "Reial Club Estanislau": 70040000,
+    "Diablos Cojos": 63530000,
+    "anihi and the anihaloors": 63860000,
+    "Gruu": 60950000,
+    "FC Carcelona": 58120000,
+    "Tikitaki de Aatun": 72810000,
+    "Yastariabros": 47820000,
     "Error del sistema": 17740000
   }
 }
