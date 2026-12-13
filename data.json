@@ -17481,6 +17481,164 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "FC Carcelona",
+      "type": "compra",
+      "amount": 59115600,
+      "detail": "Zabiri",
+      "playerId": 42610,
+      "date": "2026-12-13",
+      "sourceId": "transfer|1797120608|0|11770405|42610|59115600:buy",
+      "overpay": 46665600,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 59115600,
+      "detail": "Zabiri",
+      "playerId": 42610,
+      "date": "2026-12-13",
+      "sourceId": "transfer|1797120608|0|11770405|42610|59115600:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 8188128,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797102996|0|1598649|34717|8188128:buy",
+      "overpay": 6688128,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "venta",
+      "amount": 8188128,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797102996|0|1598649|34717|8188128:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 13779720,
+      "detail": "Camavinga",
+      "playerId": 1733,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797101479|0|13979073|1733|13779720:buy",
+      "overpay": 10379720,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 13779720,
+      "detail": "Camavinga",
+      "playerId": 1733,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797101479|0|13979073|1733|13779720:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 24727680,
+      "detail": "Ángel Pérez",
+      "playerId": 39885,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797101479|1|13979073|39885|24727680:buy",
+      "overpay": 20247680,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 24727680,
+      "detail": "Ángel Pérez",
+      "playerId": 39885,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797101479|1|13979073|39885|24727680:sell"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 41713200,
+      "detail": "Aubameyang",
+      "playerId": 25769,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797100680|0|14039644|25769|41713200:buy",
+      "overpay": 27823200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 41713200,
+      "detail": "Aubameyang",
+      "playerId": 25769,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797100680|0|14039644|25769|41713200:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "clausula_subida",
+      "amount": 3000000,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-12",
+      "sourceId": "clauseincrement|1797088244|0|13979073|34802|3000000"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "clausula_subida",
+      "amount": 500000,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-12",
+      "sourceId": "clauseincrement|1797088244|1|13979073|34802|500000"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 26139024,
+      "detail": "Berenguer",
+      "playerId": 897,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797088164|0|2061477|897|26139024:buy",
+      "overpay": 18909024,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "venta",
+      "amount": 26139024,
+      "detail": "Berenguer",
+      "playerId": 897,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797088164|0|2061477|897|26139024:sell"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 33006600,
+      "detail": "Pape Gueye",
+      "playerId": 30081,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797088164|1|2061477|30081|33006600:buy",
+      "overpay": 25226600,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 33006600,
+      "detail": "Pape Gueye",
+      "playerId": 30081,
+      "date": "2026-12-12",
+      "sourceId": "transfer|1797088164|1|2061477|30081|33006600:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -19844,23 +20002,23 @@
       "sourceId": "roundfinished|1796918676|14|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-12T14:02:16.765202+00:00",
+  "lastSync": "2026-12-13T05:51:36.733100+00:00",
   "teamValues": {
     "valero10": 74540000,
     "Real Vicentón Balompié": 78530000,
     "Saltamonti": 94580000,
     "Jajajajajaja": 75330000,
-    "Tietes FC": 57290000,
-    "Quim fc": 75070000,
+    "Tietes FC": 55790000,
+    "Quim fc": 68730000,
     "FCodina": 74500000,
     "Keko Kane": 56400000,
     "Reial Club Estanislau": 70080000,
     "Diablos Cojos": 63830000,
-    "anihi and the anihaloors": 63990000,
+    "anihi and the anihaloors": 57980000,
     "Gruu": 60750000,
-    "FC Carcelona": 58070000,
-    "Tikitaki de Aatun": 73460000,
-    "Yastariabros": 47730000,
+    "FC Carcelona": 63290000,
+    "Tikitaki de Aatun": 67080000,
+    "Yastariabros": 62740000,
     "Error del sistema": 17710000
   }
 }
