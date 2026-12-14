@@ -17708,6 +17708,95 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Saltamonti",
+      "type": "venta",
+      "amount": 1613500,
+      "detail": "Gulácsi",
+      "playerId": 38433,
+      "date": "2026-12-14",
+      "sourceId": "transfer|1797236883|0|1594869|38433|1613500:sell"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "venta",
+      "amount": 2157700,
+      "detail": "Sergio Gómez",
+      "playerId": 19299,
+      "date": "2026-12-14",
+      "sourceId": "transfer|1797235810|0|11770405|19299|2157700:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "compra",
+      "amount": 730000,
+      "detail": "David Mella",
+      "playerId": 41077,
+      "date": "2026-12-14",
+      "sourceId": "market|1797228261|0|1594880|41077|730000:buy",
+      "overpay": -50000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "compra",
+      "amount": 4120000,
+      "detail": "Lejeune",
+      "playerId": 2476,
+      "date": "2026-12-14",
+      "sourceId": "market|1797228261|1|11770405|2476|4120000:buy",
+      "overpay": 150000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "compra",
+      "amount": 1590000,
+      "detail": "Espí",
+      "playerId": 37711,
+      "date": "2026-12-14",
+      "sourceId": "market|1797228261|2|1594880|37711|1590000:buy",
+      "overpay": 90000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "compra",
+      "amount": 260000,
+      "detail": "Arnau Ortiz",
+      "playerId": 30802,
+      "date": "2026-12-14",
+      "sourceId": "market|1797228261|3|1594869|30802|260000:buy",
+      "overpay": 10000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "clausula_subida",
+      "amount": 2000000,
+      "detail": "Vinícius Jr",
+      "playerId": 15568,
+      "date": "2026-12-14",
+      "sourceId": "clauseincrement|1797226698|0|1594869|15568|2000000"
+    },
+    {
+      "manager": "FCodina",
+      "type": "clausula_subida",
+      "amount": 589000,
+      "detail": "Giménez",
+      "playerId": 1676,
+      "date": "2026-12-13",
+      "sourceId": "clauseincrement|1797203825|0|14077779|1676|589000"
+    },
+    {
+      "manager": "FCodina",
+      "type": "clausula_subida",
+      "amount": 759790,
+      "detail": "Dani Olmo",
+      "playerId": 34527,
+      "date": "2026-12-13",
+      "sourceId": "clauseincrement|1797203825|1|14077779|34527|759790"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20071,23 +20160,23 @@
       "sourceId": "roundfinished|1796918676|14|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-13T21:03:35.780327+00:00",
+  "lastSync": "2026-12-14T13:03:40.602541+00:00",
   "teamValues": {
-    "valero10": 61930000,
-    "Real Vicentón Balompié": 79000000,
-    "Saltamonti": 94850000,
-    "Jajajajajaja": 78200000,
-    "Tietes FC": 56440000,
-    "Quim fc": 82940000,
-    "FCodina": 74820000,
-    "Keko Kane": 56490000,
-    "Reial Club Estanislau": 70150000,
-    "Diablos Cojos": 64270000,
-    "anihi and the anihaloors": 58020000,
-    "Gruu": 60790000,
-    "FC Carcelona": 62230000,
-    "Tikitaki de Aatun": 67800000,
-    "Yastariabros": 62930000,
-    "Error del sistema": 17730000
+    "valero10": 62070000,
+    "Real Vicentón Balompié": 81720000,
+    "Saltamonti": 93600000,
+    "Jajajajajaja": 78300000,
+    "Tietes FC": 56890000,
+    "Quim fc": 83110000,
+    "FCodina": 75070000,
+    "Keko Kane": 56460000,
+    "Reial Club Estanislau": 70190000,
+    "Diablos Cojos": 64780000,
+    "anihi and the anihaloors": 58170000,
+    "Gruu": 60930000,
+    "FC Carcelona": 64480000,
+    "Tikitaki de Aatun": 68680000,
+    "Yastariabros": 63030000,
+    "Error del sistema": 17530000
   }
 }
