@@ -18062,6 +18062,68 @@
       "sourceId": "transfer|1797440326|0|12756155|34127|591300:sell"
     },
     {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 6966000,
+      "detail": "De Galarreta",
+      "playerId": 2055,
+      "date": "2026-12-17",
+      "sourceId": "transfer|1797509951|0|13979073|2055|6966000:buy",
+      "overpay": 4396000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "venta",
+      "amount": 6966000,
+      "detail": "De Galarreta",
+      "playerId": 2055,
+      "date": "2026-12-17",
+      "sourceId": "transfer|1797509951|0|13979073|2055|6966000:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 1181600,
+      "detail": "Rincón",
+      "playerId": 37898,
+      "date": "2026-12-17",
+      "sourceId": "transfer|1797501660|0|13979073|37898|1181600:sell"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 660000,
+      "detail": "Óscar Valentín",
+      "playerId": 5352,
+      "date": "2026-12-17",
+      "sourceId": "market|1797487502|0|14039644|5352|660000:buy",
+      "overpay": 0,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "compra",
+      "amount": 8440000,
+      "detail": "Fofana",
+      "playerId": 43272,
+      "date": "2026-12-17",
+      "sourceId": "market|1797487502|1|13990176|43272|8440000:buy",
+      "overpay": 1960000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 690000,
+      "detail": "Ochieng",
+      "playerId": 40037,
+      "date": "2026-12-17",
+      "sourceId": "market|1797487502|2|14039644|40037|690000:buy",
+      "overpay": 270000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20585,23 +20647,23 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-17T05:03:11.959731+00:00",
+  "lastSync": "2026-12-17T12:36:20.864322+00:00",
   "teamValues": {
-    "valero10": 80390000,
-    "Jajajajajaja": 79170000,
-    "Saltamonti": 95180000,
-    "Real Vicentón Balompié": 82670000,
-    "Tietes FC": 59510000,
-    "FCodina": 74170000,
-    "Quim fc": 64610000,
-    "Keko Kane": 56380000,
-    "Diablos Cojos": 62560000,
-    "Reial Club Estanislau": 70320000,
-    "anihi and the anihaloors": 59460000,
-    "Gruu": 60910000,
-    "FC Carcelona": 68210000,
-    "Tikitaki de Aatun": 71010000,
-    "Yastariabros": 54380000,
-    "Error del sistema": 17310000
+    "valero10": 80690000,
+    "Jajajajajaja": 79410000,
+    "Saltamonti": 95150000,
+    "Real Vicentón Balompié": 83070000,
+    "Tietes FC": 57440000,
+    "FCodina": 74270000,
+    "Quim fc": 65730000,
+    "Keko Kane": 56420000,
+    "Diablos Cojos": 69310000,
+    "Reial Club Estanislau": 70430000,
+    "anihi and the anihaloors": 61220000,
+    "Gruu": 60790000,
+    "FC Carcelona": 68450000,
+    "Tikitaki de Aatun": 71600000,
+    "Yastariabros": 54500000,
+    "Error del sistema": 17250000
   }
 }
