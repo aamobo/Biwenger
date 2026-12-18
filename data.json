@@ -18124,6 +18124,39 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Saltamonti",
+      "type": "compra",
+      "amount": 1585000,
+      "detail": "Aramburu",
+      "playerId": 32020,
+      "date": "2026-12-18",
+      "sourceId": "market|1797573869|0|1594869|32020|1585000:buy",
+      "overpay": 75000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 2990000,
+      "detail": "Gerard Moreno",
+      "playerId": 1927,
+      "date": "2026-12-18",
+      "sourceId": "market|1797573869|1|1603117|1927|2990000:buy",
+      "overpay": 120000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "compra",
+      "amount": 885000,
+      "detail": "Hinojo",
+      "playerId": 14466,
+      "date": "2026-12-18",
+      "sourceId": "market|1797573869|2|1594869|14466|885000:buy",
+      "overpay": 35000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20647,23 +20680,23 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-18T00:17:15.947575+00:00",
+  "lastSync": "2026-12-18T09:15:35.500303+00:00",
   "teamValues": {
-    "valero10": 80690000,
-    "Jajajajajaja": 79410000,
-    "Saltamonti": 95150000,
-    "Real Vicentón Balompié": 83070000,
-    "Tietes FC": 57440000,
-    "FCodina": 74270000,
-    "Quim fc": 65730000,
-    "Keko Kane": 56420000,
-    "Diablos Cojos": 69310000,
-    "Reial Club Estanislau": 70430000,
-    "anihi and the anihaloors": 61220000,
-    "Gruu": 60790000,
-    "FC Carcelona": 68450000,
-    "Tikitaki de Aatun": 71600000,
-    "Yastariabros": 54500000,
+    "valero10": 81240000,
+    "Jajajajajaja": 82680000,
+    "Saltamonti": 97660000,
+    "Real Vicentón Balompié": 83230000,
+    "Tietes FC": 57910000,
+    "FCodina": 74600000,
+    "Quim fc": 65870000,
+    "Keko Kane": 56600000,
+    "Diablos Cojos": 69840000,
+    "Reial Club Estanislau": 70710000,
+    "anihi and the anihaloors": 62140000,
+    "Gruu": 60850000,
+    "FC Carcelona": 68830000,
+    "Tikitaki de Aatun": 72440000,
+    "Yastariabros": 54780000,
     "Error del sistema": 17250000
   }
 }
