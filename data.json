@@ -18157,6 +18157,24 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "FC Carcelona",
+      "type": "clausula_subida",
+      "amount": 1000000,
+      "detail": "Ayoze",
+      "playerId": 2001,
+      "date": "2026-12-18",
+      "sourceId": "clauseincrement|1797628186|0|11770405|2001|1000000"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "clausula_subida",
+      "amount": 1000000,
+      "detail": "Bernardo Silva",
+      "playerId": 41086,
+      "date": "2026-12-18",
+      "sourceId": "clauseincrement|1797628186|1|11770405|41086|1000000"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20680,7 +20698,7 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-18T17:29:42.378934+00:00",
+  "lastSync": "2026-12-18T21:42:06.513336+00:00",
   "teamValues": {
     "valero10": 81240000,
     "Jajajajajaja": 82680000,
