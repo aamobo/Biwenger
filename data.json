@@ -18175,6 +18175,28 @@
       "sourceId": "clauseincrement|1797628186|1|11770405|41086|1000000"
     },
     {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 440000,
+      "detail": "Hugo Burcio",
+      "playerId": 39813,
+      "date": "2026-12-19",
+      "sourceId": "market|1797660230|0|14039644|39813|440000:buy",
+      "overpay": 10000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 2000000,
+      "detail": "Kochorashvili",
+      "playerId": 37733,
+      "date": "2026-12-19",
+      "sourceId": "market|1797660230|1|12756155|37733|2000000:buy",
+      "overpay": 630000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20698,23 +20720,23 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-19T04:24:33.414883+00:00",
+  "lastSync": "2026-12-19T11:39:14.399965+00:00",
   "teamValues": {
-    "valero10": 81240000,
-    "Jajajajajaja": 82680000,
-    "Saltamonti": 97660000,
-    "Real Vicentón Balompié": 83230000,
-    "Tietes FC": 57910000,
-    "FCodina": 74600000,
-    "Quim fc": 65870000,
-    "Keko Kane": 56600000,
-    "Diablos Cojos": 69840000,
-    "Reial Club Estanislau": 70710000,
-    "anihi and the anihaloors": 62140000,
-    "Gruu": 60850000,
-    "FC Carcelona": 68830000,
-    "Tikitaki de Aatun": 72440000,
-    "Yastariabros": 54780000,
-    "Error del sistema": 17250000
+    "valero10": 81570000,
+    "Jajajajajaja": 82870000,
+    "Saltamonti": 97570000,
+    "Real Vicentón Balompié": 83080000,
+    "Tietes FC": 59510000,
+    "FCodina": 74790000,
+    "Quim fc": 66310000,
+    "Keko Kane": 56620000,
+    "Diablos Cojos": 70180000,
+    "Reial Club Estanislau": 70720000,
+    "anihi and the anihaloors": 62640000,
+    "Gruu": 60890000,
+    "FC Carcelona": 68960000,
+    "Tikitaki de Aatun": 73090000,
+    "Yastariabros": 54990000,
+    "Error del sistema": 17200000
   }
 }
