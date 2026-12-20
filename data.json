@@ -18264,6 +18264,15 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "FCodina",
+      "type": "venta",
+      "amount": 2039400,
+      "detail": "Rosier",
+      "playerId": 33970,
+      "date": "2026-12-20",
+      "sourceId": "transfer|1797782854|0|14077779|33970|2039400:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20787,14 +20796,14 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-20T11:47:01.848306+00:00",
+  "lastSync": "2026-12-20T16:59:31.099876+00:00",
   "teamValues": {
     "valero10": 82080000,
     "Jajajajajaja": 83000000,
     "Saltamonti": 97460000,
     "Real Vicentón Balompié": 83190000,
     "Tietes FC": 59690000,
-    "FCodina": 54370000,
+    "FCodina": 52350000,
     "Quim fc": 66550000,
     "Keko Kane": 56700000,
     "Diablos Cojos": 70490000,
