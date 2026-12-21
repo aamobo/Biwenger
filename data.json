@@ -18313,6 +18313,24 @@
       "sourceId": "transfer|1797788058|1|1597817|26930|119691360:sell"
     },
     {
+      "manager": "FCodina",
+      "type": "venta",
+      "amount": 2405500,
+      "detail": "Isaac Romero",
+      "playerId": 32363,
+      "date": "2026-12-20",
+      "sourceId": "transfer|1797806740|0|14077779|32363|2405500:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 152900,
+      "detail": "Guevara",
+      "playerId": 17369,
+      "date": "2026-12-20",
+      "sourceId": "transfer|1797803867|0|1594880|17369|152900:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20836,14 +20854,14 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-20T21:14:08.923897+00:00",
+  "lastSync": "2026-12-21T04:38:38.819755+00:00",
   "teamValues": {
     "valero10": 82080000,
     "Jajajajajaja": 83000000,
     "Saltamonti": 97460000,
-    "Real Vicentón Balompié": 56870000,
+    "Real Vicentón Balompié": 56720000,
     "Tietes FC": 59690000,
-    "FCodina": 75230000,
+    "FCodina": 72890000,
     "Quim fc": 66550000,
     "Keko Kane": 56700000,
     "Diablos Cojos": 70490000,
