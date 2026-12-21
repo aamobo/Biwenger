@@ -18331,6 +18331,122 @@
       "sourceId": "transfer|1797803867|0|1594880|17369|152900:sell"
     },
     {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 78282936,
+      "detail": "Rodri",
+      "playerId": 429,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797861571|0|14039644|429|78282936:buy",
+      "overpay": 62262936,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "venta",
+      "amount": 78282936,
+      "detail": "Rodri",
+      "playerId": 429,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797861571|0|14039644|429|78282936:sell"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "clausula_subida",
+      "amount": 500000,
+      "detail": "Isco",
+      "playerId": 1249,
+      "date": "2026-12-21",
+      "sourceId": "clauseincrement|1797846093|0|13990176|1249|500000"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 113821200,
+      "detail": "Bellingham",
+      "playerId": 30477,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797845568|0|1603117|30477|113821200:buy",
+      "overpay": 91681200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "venta",
+      "amount": 113821200,
+      "detail": "Bellingham",
+      "playerId": 30477,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797845568|0|1603117|30477|113821200:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 3085400,
+      "detail": "Iker Luque",
+      "playerId": 40552,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797844954|0|1594880|40552|3085400:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "compra",
+      "amount": 140806155,
+      "detail": "Mbappé",
+      "playerId": 19577,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797844931|0|1594880|19577|140806155:buy",
+      "overpay": 113636155,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 140806155,
+      "detail": "Mbappé",
+      "playerId": 19577,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797844931|0|1594880|19577|140806155:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 688300,
+      "detail": "Diego Rico",
+      "playerId": 5678,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797844875|0|1594880|5678|688300:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 8647700,
+      "detail": "Camello",
+      "playerId": 17756,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797844875|1|1594880|17756|8647700:sell"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "venta",
+      "amount": 4825900,
+      "detail": "Expósito",
+      "playerId": 19862,
+      "date": "2026-12-21",
+      "sourceId": "transfer|1797838240|0|1597817|19862|4825900:sell"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "compra",
+      "amount": 710000,
+      "detail": "Pablo Martínez",
+      "playerId": 4245,
+      "date": "2026-12-21",
+      "sourceId": "market|1797832903|0|1597817|4245|710000:buy",
+      "overpay": 0,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20854,23 +20970,23 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-21T04:38:38.819755+00:00",
+  "lastSync": "2026-12-21T14:33:51.098546+00:00",
   "teamValues": {
-    "valero10": 82080000,
-    "Jajajajajaja": 83000000,
-    "Saltamonti": 97460000,
-    "Real Vicentón Balompié": 56720000,
-    "Tietes FC": 59690000,
-    "FCodina": 72890000,
-    "Quim fc": 66550000,
-    "Keko Kane": 56700000,
-    "Diablos Cojos": 70490000,
-    "Reial Club Estanislau": 74430000,
-    "anihi and the anihaloors": 63170000,
-    "Gruu": 60950000,
-    "FC Carcelona": 69950000,
-    "Tikitaki de Aatun": 73720000,
-    "Yastariabros": 55250000,
-    "Error del sistema": 37870000
+    "valero10": 82740000,
+    "Jajajajajaja": 78100000,
+    "Saltamonti": 97370000,
+    "Real Vicentón Balompié": 72000000,
+    "Tietes FC": 59580000,
+    "FCodina": 73340000,
+    "Quim fc": 82860000,
+    "Keko Kane": 34750000,
+    "Diablos Cojos": 70860000,
+    "Reial Club Estanislau": 54490000,
+    "anihi and the anihaloors": 63670000,
+    "Gruu": 60920000,
+    "FC Carcelona": 69990000,
+    "Tikitaki de Aatun": 74300000,
+    "Yastariabros": 55530000,
+    "Error del sistema": 37890000
   }
 }
