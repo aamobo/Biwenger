@@ -18531,6 +18531,106 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "valero10",
+      "type": "compra",
+      "amount": 7668000,
+      "detail": "Koundé",
+      "playerId": 18945,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797960173|0|1594907|18945|7668000:buy",
+      "overpay": 3408000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 7668000,
+      "detail": "Koundé",
+      "playerId": 18945,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797960173|0|1594907|18945|7668000:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 4752000,
+      "detail": "Castrín",
+      "playerId": 38072,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797957743|0|13979073|38072|4752000:buy",
+      "overpay": 2112000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "valero10",
+      "type": "venta",
+      "amount": 4752000,
+      "detail": "Castrín",
+      "playerId": 38072,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797957743|0|13979073|38072|4752000:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "compra",
+      "amount": 10562400,
+      "detail": "Juan Iglesias",
+      "playerId": 23840,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797957743|1|13979073|23840|10562400:buy",
+      "overpay": 5532400,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "venta",
+      "amount": 10562400,
+      "detail": "Juan Iglesias",
+      "playerId": 23840,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797957743|1|13979073|23840|10562400:sell"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 15192000,
+      "detail": "Fofana",
+      "playerId": 43272,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797955289|0|1603117|43272|15192000:buy",
+      "overpay": 8322000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "venta",
+      "amount": 15192000,
+      "detail": "Fofana",
+      "playerId": 43272,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797955289|0|1603117|43272|15192000:sell"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 14738630,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797955289|1|1603117|34717|14738630:buy",
+      "overpay": 11608630,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 14738630,
+      "detail": "Logan Costa",
+      "playerId": 34717,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797955289|1|1603117|34717|14738630:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21052,25 +21152,185 @@
       "ts": 1797350554,
       "date": "2026-12-15",
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
+    },
+    {
+      "manager": "valero10",
+      "type": "prima",
+      "amount": 4800000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|0|1594907|4800000"
+    },
+    {
+      "manager": "FCodina",
+      "type": "prima",
+      "amount": 5400000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|1|14077779|5400000"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "prima",
+      "amount": 5100000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|2|13990176|5100000"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "prima",
+      "amount": 5000000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|3|1598649|5000000"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "prima",
+      "amount": 5100000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|4|1603117|5100000"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "prima",
+      "amount": 5350000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|5|13978983|5350000"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "prima",
+      "amount": 5200000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|6|1594880|5200000"
+    },
+    {
+      "manager": "Saltamonti",
+      "type": "prima",
+      "amount": 4700000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|7|1594869|4700000"
+    },
+    {
+      "manager": "Gruu",
+      "type": "prima",
+      "amount": 4700000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|8|13990414|4700000"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "prima",
+      "amount": 4800000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|9|14039644|4800000"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "prima",
+      "amount": 4500000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|10|2061477|4500000"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "prima",
+      "amount": 4850000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|11|1597817|4850000"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "prima",
+      "amount": 4750000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|12|13979073|4750000"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "prima",
+      "amount": 4400000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|13|12756155|4400000"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "prima",
+      "amount": 4500000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|14|11770405|4500000"
+    },
+    {
+      "manager": "Error del sistema",
+      "type": "prima",
+      "amount": 4450000,
+      "detail": "Round 17",
+      "playerId": null,
+      "ts": 1797955526,
+      "date": "2026-12-22",
+      "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-22T13:43:28.481455+00:00",
+  "lastSync": "2026-12-22T20:43:16.495365+00:00",
   "teamValues": {
-    "valero10": 84350000,
-    "Jajajajajaja": 78130000,
-    "Saltamonti": 97420000,
+    "valero10": 85970000,
+    "Jajajajajaja": 88130000,
     "Real Vicentón Balompié": 71290000,
-    "Tietes FC": 59140000,
+    "Saltamonti": 97420000,
     "FCodina": 73930000,
     "Quim fc": 83280000,
+    "Tietes FC": 59140000,
     "Keko Kane": 34720000,
-    "Diablos Cojos": 68240000,
+    "Diablos Cojos": 61370000,
     "Reial Club Estanislau": 54800000,
-    "anihi and the anihaloors": 63980000,
+    "anihi and the anihaloors": 71650000,
     "Gruu": 60850000,
+    "Tikitaki de Aatun": 74850000,
     "FC Carcelona": 72460000,
-    "Tikitaki de Aatun": 82240000,
-    "Yastariabros": 55830000,
+    "Yastariabros": 50800000,
     "Error del sistema": 37970000
   }
 }
