@@ -18467,6 +18467,70 @@
       "sourceId": "transfer|1797886756|0|1598649|37416|5274000:sell"
     },
     {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 1132800,
+      "detail": "Maciá",
+      "playerId": 39357,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797936840|0|1594880|39357|1132800:sell"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "compra",
+      "amount": 1170000,
+      "detail": "Raúl Moro",
+      "playerId": 33697,
+      "date": "2026-12-22",
+      "sourceId": "market|1797919446|0|11770405|33697|1170000:buy",
+      "overpay": 40000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "compra",
+      "amount": 150000,
+      "detail": "Nico Serrano",
+      "playerId": 24956,
+      "date": "2026-12-22",
+      "sourceId": "market|1797919446|1|1594880|24956|150000:buy",
+      "overpay": 0,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "compra",
+      "amount": 1280000,
+      "detail": "Jonny",
+      "playerId": 1599,
+      "date": "2026-12-22",
+      "sourceId": "market|1797919446|2|11770405|1599|1280000:buy",
+      "overpay": -10000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 4350890,
+      "detail": "De Jong",
+      "playerId": 18174,
+      "date": "2026-12-22",
+      "sourceId": "market|1797919446|3|1598649|18174|4350890:buy",
+      "overpay": 40890,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "valero10",
+      "type": "compra",
+      "amount": 990000,
+      "detail": "Dmitrovic",
+      "playerId": 9090,
+      "date": "2026-12-22",
+      "sourceId": "market|1797919446|4|1594907|9090|990000:buy",
+      "overpay": 10000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -20990,23 +21054,23 @@
       "sourceId": "roundfinished|1797350554|15|13990170|3800000"
     }
   ],
-  "lastSync": "2026-12-22T05:56:05.817749+00:00",
+  "lastSync": "2026-12-22T13:43:28.481455+00:00",
   "teamValues": {
-    "valero10": 82740000,
-    "Jajajajajaja": 78100000,
-    "Saltamonti": 97370000,
-    "Real Vicentón Balompié": 72000000,
-    "Tietes FC": 59580000,
-    "FCodina": 73340000,
-    "Quim fc": 82860000,
-    "Keko Kane": 34750000,
-    "Diablos Cojos": 67930000,
-    "Reial Club Estanislau": 54490000,
-    "anihi and the anihaloors": 63670000,
-    "Gruu": 60920000,
-    "FC Carcelona": 69990000,
-    "Tikitaki de Aatun": 77230000,
-    "Yastariabros": 55530000,
-    "Error del sistema": 37890000
+    "valero10": 84350000,
+    "Jajajajajaja": 78130000,
+    "Saltamonti": 97420000,
+    "Real Vicentón Balompié": 71290000,
+    "Tietes FC": 59140000,
+    "FCodina": 73930000,
+    "Quim fc": 83280000,
+    "Keko Kane": 34720000,
+    "Diablos Cojos": 68240000,
+    "Reial Club Estanislau": 54800000,
+    "anihi and the anihaloors": 63980000,
+    "Gruu": 60850000,
+    "FC Carcelona": 72460000,
+    "Tikitaki de Aatun": 82240000,
+    "Yastariabros": 55830000,
+    "Error del sistema": 37970000
   }
 }
