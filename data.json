@@ -18631,6 +18631,15 @@
       "sourceId": "transfer|1797955289|1|1603117|34717|14738630:sell"
     },
     {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 2508800,
+      "detail": "Revivo",
+      "playerId": 43268,
+      "date": "2026-12-22",
+      "sourceId": "transfer|1797979108|0|1603117|43268|2508800:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21314,10 +21323,10 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-22T20:43:16.495365+00:00",
+  "lastSync": "2026-12-23T01:07:37.848040+00:00",
   "teamValues": {
     "valero10": 85970000,
-    "Jajajajajaja": 88130000,
+    "Jajajajajaja": 85670000,
     "Real Vicentón Balompié": 71290000,
     "Saltamonti": 97420000,
     "FCodina": 73930000,
