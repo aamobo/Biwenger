@@ -18640,6 +18640,86 @@
       "sourceId": "transfer|1797979108|0|1603117|43268|2508800:sell"
     },
     {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 490000,
+      "detail": "Claudio Giráldez",
+      "playerId": 14615,
+      "date": "2026-12-23",
+      "sourceId": "market|1798005819|0|1598649|14615|490000:buy",
+      "overpay": 10000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tietes FC",
+      "type": "compra",
+      "amount": 3356000,
+      "detail": "Robert Navarro",
+      "playerId": 24474,
+      "date": "2026-12-23",
+      "sourceId": "market|1798005819|1|12756155|24474|3356000:buy",
+      "overpay": 146000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 11158200,
+      "detail": "Carlos Romero",
+      "playerId": 26566,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1797993877|0|1598649|26566|11158200:buy",
+      "overpay": 7248200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "venta",
+      "amount": 11158200,
+      "detail": "Carlos Romero",
+      "playerId": 26566,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1797993877|0|1598649|26566|11158200:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 59411880,
+      "detail": "Pape Gueye",
+      "playerId": 30081,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1797993877|1|1598649|30081|59411880:buy",
+      "overpay": 50271880,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "venta",
+      "amount": 59411880,
+      "detail": "Pape Gueye",
+      "playerId": 30081,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1797993877|1|1598649|30081|59411880:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 1806200,
+      "detail": "Javi Morcillo",
+      "playerId": 12734,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1797993329|0|1598649|12734|1806200:sell"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 384000,
+      "detail": "Ramón Enríquez",
+      "playerId": 41411,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1797993329|1|1598649|41411|384000:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21323,23 +21403,23 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-23T01:07:37.848040+00:00",
+  "lastSync": "2026-12-23T09:40:40.491988+00:00",
   "teamValues": {
-    "valero10": 85970000,
-    "Jajajajajaja": 85670000,
-    "Real Vicentón Balompié": 71290000,
-    "Saltamonti": 97420000,
-    "FCodina": 73930000,
-    "Quim fc": 83280000,
-    "Tietes FC": 59140000,
-    "Keko Kane": 34720000,
-    "Diablos Cojos": 61370000,
-    "Reial Club Estanislau": 54800000,
-    "anihi and the anihaloors": 71650000,
-    "Gruu": 60850000,
-    "Tikitaki de Aatun": 74850000,
-    "FC Carcelona": 72460000,
-    "Yastariabros": 50800000,
-    "Error del sistema": 37970000
+    "valero10": 86280000,
+    "Jajajajajaja": 85680000,
+    "Real Vicentón Balompié": 71400000,
+    "Saltamonti": 97310000,
+    "FCodina": 74310000,
+    "Quim fc": 79580000,
+    "Tietes FC": 61840000,
+    "Keko Kane": 34640000,
+    "Diablos Cojos": 61460000,
+    "Reial Club Estanislau": 54950000,
+    "anihi and the anihaloors": 71710000,
+    "Gruu": 60720000,
+    "Tikitaki de Aatun": 86500000,
+    "FC Carcelona": 72310000,
+    "Yastariabros": 41730000,
+    "Error del sistema": 37990000
   }
 }
