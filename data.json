@@ -18720,6 +18720,64 @@
       "sourceId": "transfer|1797993329|1|1598649|41411|384000:sell"
     },
     {
+      "manager": "Diablos Cojos",
+      "type": "clausula_subida",
+      "amount": 4000000,
+      "detail": "Marcos Llorente",
+      "playerId": 2600,
+      "date": "2026-12-23",
+      "sourceId": "clauseincrement|1798039609|0|13990176|2600|4000000"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 1697500,
+      "detail": "Espí",
+      "playerId": 37711,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798034268|0|1594880|37711|1697500:sell"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 19525638,
+      "detail": "Adrián Niño",
+      "playerId": 35706,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798033118|0|1603117|35706|19525638:buy",
+      "overpay": 13965638,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "venta",
+      "amount": 19525638,
+      "detail": "Adrián Niño",
+      "playerId": 35706,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798033118|0|1603117|35706|19525638:sell"
+    },
+    {
+      "manager": "Quim fc",
+      "type": "compra",
+      "amount": 17343817,
+      "detail": "Cristian Romero",
+      "playerId": 15828,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798030029|0|14039644|15828|17343817:buy",
+      "overpay": 11273817,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 17343817,
+      "detail": "Cristian Romero",
+      "playerId": 15828,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798030029|0|14039644|15828|17343817:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21403,16 +21461,16 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-23T09:40:40.491988+00:00",
+  "lastSync": "2026-12-23T18:47:42.137104+00:00",
   "teamValues": {
     "valero10": 86280000,
-    "Jajajajajaja": 85680000,
-    "Real Vicentón Balompié": 71400000,
+    "Jajajajajaja": 85170000,
+    "Real Vicentón Balompié": 69780000,
     "Saltamonti": 97310000,
     "FCodina": 74310000,
-    "Quim fc": 79580000,
+    "Quim fc": 85650000,
     "Tietes FC": 61840000,
-    "Keko Kane": 34640000,
+    "Keko Kane": 29080000,
     "Diablos Cojos": 61460000,
     "Reial Club Estanislau": 54950000,
     "anihi and the anihaloors": 71710000,
