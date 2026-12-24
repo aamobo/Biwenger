@@ -18838,6 +18838,62 @@
       "sourceId": "transfer|1798056626|2|2061477|34802|17899848:sell"
     },
     {
+      "manager": "FC Carcelona",
+      "type": "venta",
+      "amount": 1422100,
+      "detail": "Borja Iglesias",
+      "playerId": 2009,
+      "date": "2026-12-24",
+      "sourceId": "transfer|1798104057|0|11770405|2009|1422100:sell"
+    },
+    {
+      "manager": "FC Carcelona",
+      "type": "venta",
+      "amount": 444800,
+      "detail": "José Alberto López",
+      "playerId": 42570,
+      "date": "2026-12-24",
+      "sourceId": "transfer|1798104057|1|11770405|42570|444800:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 155500,
+      "detail": "Rubén Gómez",
+      "playerId": 42021,
+      "date": "2026-12-24",
+      "sourceId": "transfer|1798102953|0|1594880|42021|155500:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 418700,
+      "detail": "Arrasate",
+      "playerId": 19508,
+      "date": "2026-12-24",
+      "sourceId": "transfer|1798102953|1|1594880|19508|418700:sell"
+    },
+    {
+      "manager": "Real Vicentón Balompié",
+      "type": "venta",
+      "amount": 149900,
+      "detail": "Barzic",
+      "playerId": 27575,
+      "date": "2026-12-24",
+      "sourceId": "transfer|1798102953|2|1594880|27575|149900:sell"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "compra",
+      "amount": 9000010,
+      "detail": "Moleiro",
+      "playerId": 30495,
+      "date": "2026-12-24",
+      "sourceId": "market|1798092265|0|13990176|30495|9000010:buy",
+      "overpay": 950010,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21521,23 +21577,23 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-24T01:13:36.066127+00:00",
+  "lastSync": "2026-12-24T09:56:37.323416+00:00",
   "teamValues": {
-    "valero10": 86280000,
-    "Jajajajajaja": 85170000,
-    "Real Vicentón Balompié": 69780000,
-    "Saltamonti": 97310000,
-    "FCodina": 74310000,
-    "Quim fc": 85650000,
-    "Tietes FC": 61840000,
-    "Keko Kane": 20640000,
-    "Diablos Cojos": 61460000,
-    "Reial Club Estanislau": 54950000,
-    "anihi and the anihaloors": 66900000,
-    "Gruu": 60720000,
-    "Tikitaki de Aatun": 83360000,
-    "FC Carcelona": 72310000,
-    "Yastariabros": 58120000,
-    "Error del sistema": 37990000
+    "valero10": 86780000,
+    "Jajajajajaja": 85560000,
+    "Real Vicentón Balompié": 69380000,
+    "Saltamonti": 97440000,
+    "FCodina": 74910000,
+    "Quim fc": 86010000,
+    "Tietes FC": 61660000,
+    "Keko Kane": 20430000,
+    "Diablos Cojos": 69650000,
+    "Reial Club Estanislau": 55120000,
+    "anihi and the anihaloors": 66950000,
+    "Gruu": 60770000,
+    "Tikitaki de Aatun": 84020000,
+    "FC Carcelona": 70380000,
+    "Yastariabros": 58600000,
+    "Error del sistema": 38050000
   }
 }
