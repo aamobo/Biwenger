@@ -18778,6 +18778,66 @@
       "sourceId": "transfer|1798030029|0|14039644|15828|17343817:sell"
     },
     {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 51018336,
+      "detail": "Roberto Fernández",
+      "playerId": 35678,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798056626|0|2061477|35678|51018336:buy",
+      "overpay": 42578336,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Keko Kane",
+      "type": "venta",
+      "amount": 51018336,
+      "detail": "Roberto Fernández",
+      "playerId": 35678,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798056626|0|2061477|35678|51018336:sell"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 9493200,
+      "detail": "Deossa",
+      "playerId": 37416,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798056626|1|2061477|37416|9493200:buy",
+      "overpay": 6353200,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 9493200,
+      "detail": "Deossa",
+      "playerId": 37416,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798056626|1|2061477|37416|9493200:sell"
+    },
+    {
+      "manager": "Yastariabros",
+      "type": "compra",
+      "amount": 17899848,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798056626|2|2061477|34802|17899848:buy",
+      "overpay": 13089848,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 17899848,
+      "detail": "Toni Martínez",
+      "playerId": 34802,
+      "date": "2026-12-23",
+      "sourceId": "transfer|1798056626|2|2061477|34802|17899848:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21461,7 +21521,7 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-23T18:47:42.137104+00:00",
+  "lastSync": "2026-12-24T01:13:36.066127+00:00",
   "teamValues": {
     "valero10": 86280000,
     "Jajajajajaja": 85170000,
@@ -21470,14 +21530,14 @@
     "FCodina": 74310000,
     "Quim fc": 85650000,
     "Tietes FC": 61840000,
-    "Keko Kane": 29080000,
+    "Keko Kane": 20640000,
     "Diablos Cojos": 61460000,
     "Reial Club Estanislau": 54950000,
-    "anihi and the anihaloors": 71710000,
+    "anihi and the anihaloors": 66900000,
     "Gruu": 60720000,
-    "Tikitaki de Aatun": 86500000,
+    "Tikitaki de Aatun": 83360000,
     "FC Carcelona": 72310000,
-    "Yastariabros": 41730000,
+    "Yastariabros": 58120000,
     "Error del sistema": 37990000
   }
 }
