@@ -18903,6 +18903,26 @@
       "sourceId": "clauseincrement|1798120308|0|1594907|38962|2000000"
     },
     {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 896490,
+      "detail": "Batalla",
+      "playerId": 32134,
+      "date": "2026-12-25",
+      "sourceId": "market|1798178560|0|1598649|32134|896490:buy",
+      "overpay": 166490,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Tikitaki de Aatun",
+      "type": "venta",
+      "amount": 542900,
+      "detail": "Hidalgo",
+      "playerId": 42569,
+      "date": "2026-12-25",
+      "sourceId": "transfer|1798173889|0|1598649|42569|542900:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21586,23 +21606,23 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-25T01:07:55.721438+00:00",
+  "lastSync": "2026-12-25T09:58:50.640689+00:00",
   "teamValues": {
-    "valero10": 86780000,
-    "Jajajajajaja": 85560000,
-    "Real Vicentón Balompié": 69380000,
-    "Saltamonti": 97440000,
-    "FCodina": 74910000,
-    "Quim fc": 86010000,
-    "Tietes FC": 61660000,
-    "Keko Kane": 20430000,
-    "Diablos Cojos": 69650000,
-    "Reial Club Estanislau": 55120000,
-    "anihi and the anihaloors": 66950000,
-    "Gruu": 60770000,
-    "Tikitaki de Aatun": 84020000,
-    "FC Carcelona": 70380000,
-    "Yastariabros": 58600000,
-    "Error del sistema": 38050000
+    "valero10": 87310000,
+    "Jajajajajaja": 85910000,
+    "Real Vicentón Balompié": 69670000,
+    "Saltamonti": 97480000,
+    "FCodina": 75470000,
+    "Quim fc": 86470000,
+    "Tietes FC": 61620000,
+    "Keko Kane": 20300000,
+    "Diablos Cojos": 69850000,
+    "Reial Club Estanislau": 55360000,
+    "anihi and the anihaloors": 67100000,
+    "Gruu": 60850000,
+    "Tikitaki de Aatun": 84920000,
+    "FC Carcelona": 70430000,
+    "Yastariabros": 59040000,
+    "Error del sistema": 38140000
   }
 }
