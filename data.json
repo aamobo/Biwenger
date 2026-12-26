@@ -18972,6 +18972,66 @@
       "sourceId": "transfer|1798208219|0|1594869|35851|152000:sell"
     },
     {
+      "manager": "Diablos Cojos",
+      "type": "compra",
+      "amount": 49397040,
+      "detail": "Giuliano Simeone",
+      "playerId": 30789,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798306067|0|13990176|30789|49397040:buy",
+      "overpay": 39047040,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "venta",
+      "amount": 49397040,
+      "detail": "Giuliano Simeone",
+      "playerId": 30789,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798306067|0|13990176|30789|49397040:sell"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "compra",
+      "amount": 27345600,
+      "detail": "Fofana",
+      "playerId": 43272,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798306067|1|13990176|43272|27345600:buy",
+      "overpay": 20095600,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Jajajajajaja",
+      "type": "venta",
+      "amount": 27345600,
+      "detail": "Fofana",
+      "playerId": 43272,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798306067|1|13990176|43272|27345600:sell"
+    },
+    {
+      "manager": "Reial Club Estanislau",
+      "type": "compra",
+      "amount": 82278000,
+      "detail": "Isco",
+      "playerId": 1249,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798294730|0|1597817|1249|82278000:buy",
+      "overpay": 66568000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "venta",
+      "amount": 82278000,
+      "detail": "Isco",
+      "playerId": 1249,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798294730|0|1597817|1249|82278000:sell"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21655,18 +21715,18 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-26T09:31:07.753750+00:00",
+  "lastSync": "2026-12-26T17:28:36.326556+00:00",
   "teamValues": {
     "valero10": 87820000,
-    "Jajajajajaja": 86250000,
+    "Jajajajajaja": 79000000,
     "Real Vicentón Balompié": 69890000,
     "Saltamonti": 97190000,
     "FCodina": 75930000,
     "Quim fc": 87250000,
     "Tietes FC": 61700000,
     "Keko Kane": 20240000,
-    "Diablos Cojos": 70020000,
-    "Reial Club Estanislau": 55520000,
+    "Diablos Cojos": 71910000,
+    "Reial Club Estanislau": 60880000,
     "anihi and the anihaloors": 71950000,
     "Gruu": 60950000,
     "Tikitaki de Aatun": 80340000,
