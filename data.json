@@ -19032,6 +19032,44 @@
       "sourceId": "transfer|1798294730|0|1597817|1249|82278000:sell"
     },
     {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 22825164,
+      "detail": "Agoumé",
+      "playerId": 32338,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798316155|0|1603117|32338|22825164:buy",
+      "overpay": 18155164,
+      "overpayRef": "su valor de mercado"
+    },
+    {
+      "manager": "Gruu",
+      "type": "venta",
+      "amount": 22825164,
+      "detail": "Agoumé",
+      "playerId": 32338,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798316155|0|1603117|32338|22825164:sell"
+    },
+    {
+      "manager": "anihi and the anihaloors",
+      "type": "venta",
+      "amount": 411500,
+      "detail": "Francho",
+      "playerId": 42726,
+      "date": "2026-12-26",
+      "sourceId": "transfer|1798313885|0|13979073|42726|411500:sell"
+    },
+    {
+      "manager": "Diablos Cojos",
+      "type": "clausula_subida",
+      "amount": 5000000,
+      "detail": "Moleiro",
+      "playerId": 30495,
+      "date": "2026-12-26",
+      "sourceId": "clauseincrement|1798306243|0|13990176|30495|5000000"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21715,10 +21753,10 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-26T17:28:36.326556+00:00",
+  "lastSync": "2026-12-26T21:30:50.736279+00:00",
   "teamValues": {
     "valero10": 87820000,
-    "Jajajajajaja": 79000000,
+    "Jajajajajaja": 83670000,
     "Real Vicentón Balompié": 69890000,
     "Saltamonti": 97190000,
     "FCodina": 75930000,
@@ -21727,8 +21765,8 @@
     "Keko Kane": 20240000,
     "Diablos Cojos": 71910000,
     "Reial Club Estanislau": 60880000,
-    "anihi and the anihaloors": 71950000,
-    "Gruu": 60950000,
+    "anihi and the anihaloors": 71530000,
+    "Gruu": 56280000,
     "Tikitaki de Aatun": 80340000,
     "FC Carcelona": 70500000,
     "Yastariabros": 59440000,
