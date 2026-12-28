@@ -19139,6 +19139,17 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Jajajajajaja",
+      "type": "compra",
+      "amount": 698000,
+      "detail": "Pedro Díaz",
+      "playerId": 34483,
+      "date": "2026-12-28",
+      "sourceId": "market|1798437723|0|1603117|34483|698000:buy",
+      "overpay": 28000,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21822,23 +21833,23 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-28T00:44:06.921962+00:00",
+  "lastSync": "2026-12-28T10:58:24.109289+00:00",
   "teamValues": {
-    "valero10": 88310000,
-    "Jajajajajaja": 83890000,
-    "Real Vicentón Balompié": 70180000,
-    "Saltamonti": 97010000,
-    "FCodina": 76370000,
-    "Quim fc": 87580000,
-    "Tietes FC": 64160000,
-    "Keko Kane": 20150000,
-    "Diablos Cojos": 70780000,
-    "Reial Club Estanislau": 61520000,
-    "anihi and the anihaloors": 71720000,
+    "valero10": 88850000,
+    "Jajajajajaja": 84730000,
+    "Real Vicentón Balompié": 70450000,
+    "Saltamonti": 96670000,
+    "FCodina": 76950000,
+    "Quim fc": 87940000,
+    "Tietes FC": 64310000,
+    "Keko Kane": 20050000,
+    "Diablos Cojos": 71010000,
+    "Reial Club Estanislau": 61790000,
+    "anihi and the anihaloors": 71860000,
     "Gruu": 56330000,
-    "Tikitaki de Aatun": 80860000,
-    "FC Carcelona": 70570000,
-    "Yastariabros": 59830000,
-    "Error del sistema": 38310000
+    "Tikitaki de Aatun": 81310000,
+    "FC Carcelona": 70680000,
+    "Yastariabros": 60210000,
+    "Error del sistema": 38360000
   }
 }
