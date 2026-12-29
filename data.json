@@ -19150,6 +19150,17 @@
       "overpayRef": "su valor de mercado"
     },
     {
+      "manager": "Tikitaki de Aatun",
+      "type": "compra",
+      "amount": 8726520,
+      "detail": "Camello",
+      "playerId": 17756,
+      "date": "2026-12-29",
+      "sourceId": "market|1798524090|0|1598649|17756|8726520:buy",
+      "overpay": 276520,
+      "overpayRef": "su valor de mercado"
+    },
+    {
       "manager": "Reial Club Estanislau",
       "type": "prima",
       "amount": 4200000,
@@ -21833,23 +21844,23 @@
       "sourceId": "roundfinished|1797955526|15|13990170|4450000"
     }
   ],
-  "lastSync": "2026-12-28T22:06:57.680948+00:00",
+  "lastSync": "2026-12-29T06:23:06.042991+00:00",
   "teamValues": {
-    "valero10": 88850000,
-    "Jajajajajaja": 84730000,
-    "Real Vicentón Balompié": 70450000,
-    "Saltamonti": 96670000,
-    "FCodina": 76950000,
-    "Quim fc": 87940000,
-    "Tietes FC": 64310000,
-    "Keko Kane": 20050000,
-    "Diablos Cojos": 71010000,
-    "Reial Club Estanislau": 61790000,
-    "anihi and the anihaloors": 71860000,
-    "Gruu": 56330000,
-    "Tikitaki de Aatun": 81310000,
-    "FC Carcelona": 70680000,
-    "Yastariabros": 60210000,
-    "Error del sistema": 38360000
+    "valero10": 89320000,
+    "Jajajajajaja": 84940000,
+    "Real Vicentón Balompié": 70660000,
+    "Saltamonti": 96480000,
+    "FCodina": 77410000,
+    "Quim fc": 88200000,
+    "Tietes FC": 64500000,
+    "Keko Kane": 19970000,
+    "Diablos Cojos": 71250000,
+    "Reial Club Estanislau": 62000000,
+    "anihi and the anihaloors": 72070000,
+    "Gruu": 56390000,
+    "Tikitaki de Aatun": 90180000,
+    "FC Carcelona": 70700000,
+    "Yastariabros": 60580000,
+    "Error del sistema": 38370000
   }
 }
